@@ -367,6 +367,6 @@
  ],
  "status": "stale",
  "fetched_at": "2026-11-28T03:35:20Z",
- "last_attempt": "2026-12-03T12:57:41Z",
+ "last_attempt": "2026-12-03T21:13:12Z",
  "last_error": "HTTPError: HTTP Error 403: Forbidden"
 }
