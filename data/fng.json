@@ -1,9 +1,9 @@
 {
   "source": "cnn",
   "status": "ok",
-  "data_time": "2026-12-04T01:00:00Z",
-  "fetched_at": "2026-12-04T08:25:19Z",
-  "last_attempt": "2026-12-04T08:25:19Z",
+  "data_time": "2026-12-04T10:34:16Z",
+  "fetched_at": "2026-12-04T10:49:55Z",
+  "last_attempt": "2026-12-04T10:49:55Z",
   "last_error": null,
   "score": 47.1,
   "rating": "neutral",
@@ -1021,7 +1021,7 @@
       47.1
     ],
     [
-      1796346000000,
+      1796380456000,
       47.1
     ]
   ]
