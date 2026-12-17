@@ -1,21 +1,17 @@
 {
   "source": "cnn",
   "status": "ok",
-  "data_time": "2026-12-16T20:00:17Z",
-  "fetched_at": "2026-12-16T20:03:38Z",
-  "last_attempt": "2026-12-16T20:03:38Z",
+  "data_time": "2026-12-16T23:59:53Z",
+  "fetched_at": "2026-12-17T01:56:51Z",
+  "last_attempt": "2026-12-17T01:56:51Z",
   "last_error": null,
-  "score": 22.5,
+  "score": 22.6,
   "rating": "extreme fear",
   "previous_close": 22.1,
   "previous_1_week": 27.9,
   "previous_1_month": 31.1,
   "previous_1_year": 46.4,
   "history": [
-    [
-      1765843200000,
-      46.4
-    ],
     [
       1765929600000,
       37.7
@@ -1018,11 +1014,11 @@
     ],
     [
       1797379200000,
-      22.5
+      22.6
     ],
     [
-      1797451217000,
-      22.5
+      1797465593000,
+      22.6
     ]
   ]
 }
